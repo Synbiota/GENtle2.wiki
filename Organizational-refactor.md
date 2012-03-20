@@ -5,6 +5,7 @@ I intend to refactor some of the code base to accomplish three goals really
 3. Enhance separation of concerns
 
 Basically I'll be doing a few things to the code base:
+
 1. **Light Restructure** - Third party libraries are going to be placed into an asset folder, plug-ins are great where they are so they don't need to be moved, some of the scripts existing are unobvious to their purpose, these need to find a nicer home.
 2. **Load restructure** - We may want to make a loader to include all the scripts if speed on opening is not our absolute top priority, adding a loader script will be negligible and may actually improve future load times.
 3. **Separation of concerns** - I'd like to remove inline CSS styles and JS code from HTML elements, these are better use to us when not inline with HTML content. Likewise, we may wish to have a small template engine to do some of the JS that builds HTML. This also includes consistency of how event listeners are implemented in some places.
