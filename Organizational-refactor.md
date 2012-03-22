@@ -1,3 +1,12 @@
+#Process
+##Next steps
+
+* Load code through http://jsbeautifier.org/ as a script, or something to give us a consistent style/white-space standard automatically.
+* Find a http://www.jshint.com/ profile that works for our project, automate static analysis so we can rapidly spot the easy bugs.
+* Build a utility to abstract away some of the HTML string building and dialog actions
+* config.js, common.js and main.js need to become more clear as to their purposes, or turned into a utility object.
+
+#Purpose
 I intend to refactor some of the code base to accomplish three goals really
 
 1. Make it faster for a new contributor to get working
