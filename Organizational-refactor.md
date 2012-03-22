@@ -1,3 +1,5 @@
+#Organizational refactor
+
 #Process
 ##Next steps
 
@@ -5,6 +7,7 @@
 * Find a http://www.jshint.com/ profile that works for our project, automate static analysis so we can rapidly spot the easy bugs.
 * Build a utility to abstract away some of the HTML string building and dialog actions
 * config.js, common.js and main.js need to become more clear as to their purposes, or turned into a utility object.
+* Script loader, so we can add new scripts as an array or on-demand rather than all-at-once.
 
 #Purpose
 I intend to refactor some of the code base to accomplish three goals really
