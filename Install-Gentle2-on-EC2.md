@@ -26,3 +26,14 @@ Should we start creating branches and other things, the instructions here may be
 2. Extract to local folder
 3. Use an SCP program to copy/replace files on web root.
 
+
+## GENtle2 config
+
+GENtle2 needs the PHP CuRL and SSL packages. To install:
+
+1. zypper in php5-curl
+2. zypper in php5-openssl
+3. edit /etc/php5/apache2/php.ini and uncomment line ";extension=php_openssl.dll"
+4. apache2ctl  -k restart
+
+Each GENtle2 instance needs to have config.js.template copied to config.js, and edited to fit the installation (basically, Synbiota API URL). config.js will _never_ be checked into git.
