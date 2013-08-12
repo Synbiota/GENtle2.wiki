@@ -1,4 +1,6 @@
-#Organizational refactor
+#Organizational refactor [deprecated]
+
+The contents of this entry are no longer relevant and connected to the project.
 
 #Process
 ##Next steps
