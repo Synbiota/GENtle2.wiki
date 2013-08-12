@@ -16,7 +16,7 @@ No plugins, no flash, no interaction needed from the server, just pure JavaScrip
     Newer versions of Google Chrome, Safari & Opera
     IE9
 
-**Optimize around limitations**
+**Bugs to watch**
 
 Not all CSS properties are supported only most common ones so some will not render.
 
