@@ -14,7 +14,7 @@ No plugins, no flash, no interaction needed from the server, just pure JavaScrip
 
     Firefox 3.5+
     Newer versions of Google Chrome, Safari & Opera
-    IE9
+    IE => 9
 
 **Bugs to watch**
 
@@ -31,5 +31,5 @@ Scalable Vector Graphic images have issues rendering because they taint the Canv
 
 **Backend**
 
-The backend uses file called sendfeedback.php and uses PHPMailer to send emails with attached screenshot to any email address. The file sendfeedback.php can be edited to change To and From information along with options to embed or attach screenshot in the email.
+The backend uses a file called sendfeedback.php and uses PHPMailer to send emails with attached screenshot to any email address. The file sendfeedback.php can be edited to change To and From information along with options to embed or attach screenshot in the email.
 
