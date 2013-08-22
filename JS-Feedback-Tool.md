@@ -20,7 +20,7 @@ No plugins, no flash, no interaction needed from the server, just pure JavaScrip
 
 The backend uses a file called sendfeedback.php and uses PHPMailer to send emails with attached screenshot to any email address. The file sendfeedback.php can be edited to change To and From information along with options to embed or attach screenshot in the email.
 
-### **Example Script for HTML**
+### **Example Integration Script for HTML**
 
 ``` 
 <script src="js/jquery.js"></script>
