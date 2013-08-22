@@ -53,7 +53,7 @@ The backend uses a file called sendfeedback.php and uses PHPMailer to send email
 * Scalable Vector Graphic images have issues rendering because they taint the Canvas.
 
 ### **Maintenance**
-html2canvas.js does not support all CSS properties and so there might be issues with rendering. The html2canvas.js file should be update constantly to account for all changes made in the master branch at github. The feedback.js file should only be update via Synbiota Inc. sources and not github because that file is unique to Synbiota.ca and gentle.synbiota.ca has a unique file as well. It will also be a good practice to update PHPMailer library to the latest version. The relevant CSS files for feedback.js can be changed for better UI. In addition the sendfeedback.php file should be edited for desired email from, to and message options. 
+html2canvas.js does not support all CSS properties and so there might be issues with rendering. The html2canvas.js file should be updated constantly to account for all changes made in the master branch at github. The feedback.js file should only be updated via Synbiota Inc. sources and not github because that file is unique to Synbiota.ca and gentle.synbiota.ca has a unique file as well. It will also be a good practice to update PHPMailer library to the latest version. The relevant CSS files for feedback.js can be changed for better UI. In addition the sendfeedback.php file should be edited for desired email from, to and message options. 
 
 * html2canvas.js [@github](https://github.com/niklasvh/html2canvas)
 * feedback.js [@github](https://github.com/niklasvh/feedback.js) (for reference only do not update code from github)
