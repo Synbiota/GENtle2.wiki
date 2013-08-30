@@ -59,6 +59,100 @@ html2canvas.js does not support all CSS properties and so there might be issues 
 * feedback.js [@github](https://github.com/niklasvh/feedback.js) (for reference only do not update code from github)
 * PHP Mailer Library [@google](https://code.google.com/a/apache-extras.org/p/phpmailer/)
 
+### **Sample User System Info (sent in email):**
+
+**Firefox**
+```
+
+-------end of message-------[   Browser Code Name: Mozilla   ]-----
+
+
+[   Browser Name: Netscape   ]-----
+
+
+[   Browser Version: 5.0 (Windows)   ]-----
+
+
+[   Cookies Enabled : true   ]-----
+
+
+[   Browser on line: true   ]-----
+
+
+[   Operating System : Win32   ]-----
+
+
+[   User-agent Header: Mozilla/5.0 (Windows NT 6.2; WOW64; rv:23.0) Gecko/20100101 Firefox/23.0   ]-----end of system info------
+```
+**Chrome**
+```
+-------end of message-------[   Browser Code Name: Mozilla   ]-----
+
+
+[   Browser Name: Netscape   ]-----
+
+
+[   Browser Version: 5.0 (Windows NT 6.2; WOW64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/29.0.1547.57 Safari/537.36   ]-----
+
+
+[   Cookies Enabled : true   ]-----
+
+
+[   Browser on line: true   ]-----
+
+
+[   Operating System : Win32   ]-----
+
+
+[   User-agent Header: Mozilla/5.0 (Windows NT 6.2; WOW64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/29.0.1547.57 Safari/537.36   ]-----end of system info------
+```
+
+
+**Internet Explorer**
+```
+-------end of message-------[   Browser Code Name: Mozilla   ]-----
+
+
+[   Browser Name: Microsoft Internet Explorer   ]-----
+
+
+[   Browser Version: 5.0 (compatible; MSIE 10.0; Windows NT 6.2; WOW64; Trident/6.0; .NET4.0E; .NET4.0C; .NET CLR 3.5.30729; .NET CLR 2.0.50727; .NET CLR 3.0.30729; HPNTDFJS)   ]-----
+
+
+[   Cookies Enabled : true   ]-----
+
+
+[   Browser on line: true   ]-----
+
+
+[   Operating System : Win32   ]-----
+
+
+[   User-agent Header: Mozilla/5.0 (compatible; MSIE 10.0; Windows NT 6.2; WOW64; Trident/6.0; .NET4.0E; .NET4.0C; .NET CLR 3.5.30729; .NET CLR 2.0.50727; .NET CLR 3.0.30729; HPNTDFJS)   ]-----end of system info------
+```
+**Opera**
+```
+-------end of message-------[   Browser Code Name: Mozilla   ]-----
+
+
+[   Browser Name: Netscape   ]-----
+
+
+[   Browser Version: 5.0 (Windows NT 6.2; WOW64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/29.0.1547.57 Safari/537.36 OPR/16.0.1196.62   ]-----
+
+
+[   Cookies Enabled : true   ]-----
+
+
+[   Browser on line: true   ]-----
+
+
+[   Operating System : Win32   ]-----
+
+
+[   User-agent Header: Mozilla/5.0 (Windows NT 6.2; WOW64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/29.0.1547.57 Safari/537.36 OPR/16.0.1196.62   ]-----end of system info------
+```
+
 ### **Keeping Track of Issues and Bugs:**
 **Visit the following links for Examples and more information regarding the Feedback Tool:**
 
