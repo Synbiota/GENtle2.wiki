@@ -11,4 +11,6 @@ This is a guide for installing and running the refactor version of GENtle. Bear 
 
 ## Building the documentation
 
-For now, grunt is only used to build the documentation. Run `grunt watch` will update the documentation and rebuild it automatically when JS files are edited/added/deleted.
+For now, grunt is only used to build the documentation. Run `grunt watch` to update the documentation and rebuild it automatically when JS files are edited/added/deleted.
+
+The documentation lives in `./docs/`. 
