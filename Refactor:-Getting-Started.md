@@ -5,12 +5,12 @@ This is a guide for installing and running the refactor version of GENtle. Bear 
 
 ## Installation
 
-1. Clone the repo using `git clone git@github.com:Synbiota/GENtle2.git gentle` and `cd` into it.
-1. You'll need recent versions of [node](http://nodejs.org/) and [npm](https://npmjs.org/) to run Grunt
+1. Clone the repo using `git clone git@github.com:Synbiota/GENtle2.git gentle`, `cd` into it and pull the refactor branch (`git pull origin feature/refactor && git checkout feature/refactor`).
+1. You'll need recent versions of [node](http://nodejs.org/) and [npm](https://npmjs.org/) to run build the documentation
 1. Run `npm install` to install the grunt modules.
 
 ## Building the documentation
 
-For now, grunt is only used to build the documentation. Run `grunt watch` to update the documentation and rebuild it automatically when JS files are edited/added/deleted.
+We use grunt to build the documentation in real time. Run `grunt watch` to update the documentation and rebuild it automatically when JS files are edited/added/deleted.
 
 The documentation lives in `./docs/`. 
