@@ -1,23 +1,13 @@
-Existing formats
-
- * A
- * B
- * C...
-
-Concept for new format
-
-....
-
-Proposed changes, or possible issues.
 
 
-Features
+
+## Features
 
 
-Translating data sets
+## Ranges
 
+Interface: 
 
-Compute diffs of DNA
-
-
-Abstraction layer information
+* `from`: Start of the range 0-based. Always relative to the sense strand.
+* `length`: Can be 0.
+* `reverse`: Which strand the range applies to.
