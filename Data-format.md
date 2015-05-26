@@ -3,7 +3,7 @@
 Interface: 
 
 * `from`: Start of the range 0-based. Always relative to the sense strand.
-* `length`: Can be 0.
+* `size`: Can be 0.
 * `reverse`: Which strand the range applies to.
 * `to`: Value is exclusive (previously was inclusive for forward strand).  Will always be `>= from`.
 
