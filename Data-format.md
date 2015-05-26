@@ -21,4 +21,4 @@ class Range {
 }
 
 ```
-Range model added with https://github.com/Synbiota/GENtle2/commit/f1a2b72fbaaa2848b5bb8939ae7861e8583b5bfb
+Range model added with [`218756`](https://github.com/Synbiota/GENtle2/commit/2187560ddc733b2175cf889f0e91a59a534d670a)
